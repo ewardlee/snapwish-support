@@ -1,0 +1,51 @@
+const sharePanel = document.querySelector('[data-page-share]');
+const shareLink = sharePanel.querySelector('input');
+const shareStatus = sharePanel.querySelector('[role="status"]');
+const shareButton = sharePanel.querySelector('[data-native-share]');
+const copyButton = sharePanel.querySelector('[data-copy-share]');
+
+if (new URL(location.href).searchParams.get('source') === 'share') {
+  const store = document.querySelector('[data-share-campaign]');
+  const storeUrl = new URL(store.href);
+  storeUrl.searchParams.set('ct', store.dataset.shareCampaign);
+  store.href = storeUrl.href;
+
+  for (const link of document.querySelectorAll('footer nav a[hreflang], a[data-keep-share]')) {
+    const url = new URL(link.href);
+    url.searchParams.set('source', 'share');
+    link.href = url.href;
+  }
+}
+
+function selectShareLink() {
+  shareLink.focus();
+  shareLink.select();
+  shareStatus.textContent = sharePanel.dataset.manual;
+}
+
+if (typeof navigator.share === 'function') {
+  shareButton.hidden = false;
+  shareButton.addEventListener('click', async () => {
+    shareStatus.textContent = '';
+    try {
+      await navigator.share({
+        title: document.querySelector('h1').textContent,
+        url: shareLink.value,
+      });
+    } catch (error) {
+      if (error.name !== 'AbortError') selectShareLink();
+    }
+  });
+}
+
+if (typeof navigator.clipboard?.writeText === 'function') {
+  copyButton.hidden = false;
+  copyButton.addEventListener('click', async () => {
+    try {
+      await navigator.clipboard.writeText(shareLink.value);
+      shareStatus.textContent = sharePanel.dataset.copied;
+    } catch {
+      selectShareLink();
+    }
+  });
+}

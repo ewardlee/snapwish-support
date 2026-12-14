@@ -22,3 +22,11 @@ a { color: #653d72; text-underline-offset: .17em; }
 a:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
 footer { border-top: 1px solid #dcd0da; padding-block: 1.25rem 2rem; }
 nav { display: flex; flex-wrap: wrap; gap: .6rem 1.1rem; margin-block-start: .75rem; }
+.page-share { margin-block: 1.25rem 2.5rem; padding: .9rem 1.1rem; border: 1px solid #dcd0da; border-radius: .55rem; }
+.page-share summary { cursor: pointer; color: #653d72; font-weight: 650; }
+.page-share label { display: block; margin-block: .7rem .25rem; }
+.page-share input { width: 100%; padding: .45rem .6rem; color: inherit; background: #fffaf4; border: 1px solid #836b8b; border-radius: .3rem; font: inherit; }
+.share-actions:has(button:not([hidden])) { display: flex; flex-wrap: wrap; gap: .6rem; margin-block-start: .65rem; }
+.share-actions button { color: #512e65; background: #fffaf4; border: 1px solid #836b8b; border-radius: .3rem; font: inherit; padding: .45rem .75rem; cursor: pointer; }
+.share-status { margin-block: .55rem 0; }
+.share-status:empty { margin: 0; }
