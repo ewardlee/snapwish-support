@@ -4,13 +4,18 @@ const shareStatus = sharePanel.querySelector('[role="status"]');
 const shareButton = sharePanel.querySelector('[data-native-share]');
 const copyButton = sharePanel.querySelector('[data-copy-share]');
 
-if (new URL(location.href).searchParams.get('source') === 'share') {
-  for (const store of document.querySelectorAll('a[data-share-campaign]')) {
+const source = new URL(location.href).searchParams.get('source');
+const campaignAttribute = { share: 'data-share-campaign', youtube: 'data-youtube-campaign' };
+if (Object.hasOwn(campaignAttribute, source)) {
+  const attribute = campaignAttribute[source];
+  for (const store of document.querySelectorAll(`a[${attribute}]`)) {
     const storeUrl = new URL(store.href);
-    storeUrl.searchParams.set('ct', store.dataset.shareCampaign);
+    storeUrl.searchParams.set('ct', store.getAttribute(attribute));
     store.href = storeUrl.href;
   }
+}
 
+if (source === 'share') {
   for (const link of document.querySelectorAll('footer nav a[hreflang], a[data-keep-share]')) {
     const url = new URL(link.href);
     url.searchParams.set('source', 'share');
