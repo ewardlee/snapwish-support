@@ -1,5 +1,14 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light dark"><title>SnapWish — Support & Privacy</title><style>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light dark"><title>SnapWish: Pose Camera for iPhone | Show the photo you want</title>
+<meta name="description" content="Show friends the pose and framing you want before handing over your iPhone. Try SnapWish with 30 free photos, with a one-time Pro unlock.">
+<link rel="canonical" href="https://ewardlee.github.io/snapwish-support/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="SnapWish: Pose Camera for iPhone">
+<meta property="og:description" content="Show someone the pose and framing you want before they take the photo.">
+<meta property="og:url" content="https://ewardlee.github.io/snapwish-support/">
+<meta property="og:image" content="https://ewardlee.github.io/snapwish-support/guides/choose-a-pose/choose-a-pose-poster.jpg">
+<meta property="og:image:alt" content="SnapWish iPhone screen showing pose guides.">
+<meta name="twitter:card" content="summary"><style>
 :root{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:#302536;background:#fbf5ee}*{box-sizing:border-box}body{margin:0}header{background:linear-gradient(140deg,#241b40,#634067);color:#fff2de;padding:64px 24px 42px}main,.wrap{max-width:800px;margin:auto}header h1{font-family:Georgia,serif;font-size:clamp(42px,8vw,76px);font-weight:400;letter-spacing:-.035em;margin:0 0 12px}header p{font-size:19px;max-width:580px;line-height:1.55}main{padding:24px}section{padding:26px 0;border-bottom:1px solid #dcd0da}h2{font-family:Georgia,serif;font-weight:400;font-size:30px;margin:8px 0 16px}p,li{line-height:1.65}a{color:#765181;overflow-wrap:anywhere}nav a{color:#ffe0ab;margin-right:24px}footer{padding:24px;color:#766c76} @media(prefers-color-scheme:dark){:root{background:#18151e;color:#f3e6dc}a{color:#e3c0ec}section{border-color:#3d3343}footer{color:#cbbdcd}}
 
 header .download-link {
@@ -28,11 +37,71 @@ header .download-link {
   width: fit-content;
   padding-block: .35rem;
 }
-#download :focus-visible, header .download-link:focus-visible {
+#download :focus-visible, header a:focus-visible {
   outline: 2px solid currentColor;
   outline-offset: 3px;
 }
-</style></head><body><header><div class="wrap"><h1>SnapWish</h1><p>The photo you imagined, finally.</p><a class="download-link" href="#download">Download for iPhone</a><nav><a href="#support">Support</a><a href="#privacy">Privacy</a><a href="#credits">Photo credits</a><a href="holiday/">Holiday photo challenges</a><a href="guides/travel-photos/us/">Travel photo tips</a><a href="guides/choose-a-pose/">Pose guide demo</a><a href="guides/weihnachtsmarkt-fotos/" lang="de-DE">Weihnachtsmarkt-Fotos</a><a href="guides/fotos-na-praia/" lang="pt-BR">Fotos na praia</a><a href="guides/photo-famille-fetes/" lang="fr-FR">Photo de famille à Noël</a><a href="guides/foto-capodanno/" lang="it-IT">Foto di gruppo a Capodanno</a><a href="guides/fotos-cabalgata-reyes/" lang="es-ES">Fotos en la Cabalgata de Reyes</a></nav></div></header><main>
+
+.hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 1.25rem 2rem;
+}
+.hero-copy p { margin: 0 0 1rem; }
+.hero-copy .allowance { font-size: 1rem; margin-block: .05rem 0; }
+.hero-demo {
+  display: grid;
+  justify-items: center;
+  gap: .45rem;
+  color: #ffe0ab;
+  text-align: center;
+}
+.hero-demo img {
+  display: block;
+  width: auto;
+  height: clamp(140px, 26vw, 230px);
+  max-width: 100%;
+  border-radius: .65rem;
+  object-fit: contain;
+  border: 1px solid #a582a8;
+}
+header nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .45rem 1rem;
+  margin-top: 1.6rem;
+}
+header nav a { margin: 0; }
+.section-nav { margin-top: 1rem; }
+.section-nav a { color: inherit; margin-right: 1.25rem; }
+@media (max-width: 370px) {
+  .hero { grid-template-columns: minmax(0, 1fr); }
+  .hero-demo { justify-self: start; }
+}
+</style></head><body><header><div class="wrap">
+  <div class="hero">
+    <div class="hero-copy">
+      <h1>SnapWish</h1>
+      <p>Show them the photo you want. Pick a pose or frame the shot before you hand over your iPhone.</p>
+      <a class="download-link" href="#download">Download for iPhone</a>
+      <p class="allowance">30 successful captures free. One-time Pro unlock.</p>
+    </div>
+    <a class="hero-demo" href="guides/choose-a-pose/">
+      <img src="guides/choose-a-pose/choose-a-pose-poster.jpg" width="720" height="1560" alt="">
+      <span>Watch the 6-second demo</span>
+    </a>
+  </div>
+  <nav aria-label="Photo guides">
+    <a href="holiday/">Holiday photo challenges</a>
+    <a href="guides/travel-photos/us/">Travel photo tips</a>
+    <a href="guides/weihnachtsmarkt-fotos/" lang="de-DE">Weihnachtsmarkt-Fotos</a>
+    <a href="guides/fotos-na-praia/" lang="pt-BR">Fotos na praia</a>
+    <a href="guides/photo-famille-fetes/" lang="fr-FR">Photo de famille à Noël</a>
+    <a href="guides/foto-capodanno/" lang="it-IT">Foto di gruppo a Capodanno</a>
+    <a href="guides/fotos-cabalgata-reyes/" lang="es-ES">Fotos en la Cabalgata de Reyes</a>
+  </nav>
+</div></header><main>
 
 <section id="download" aria-labelledby="download-title">
 <h2 id="download-title">Download SnapWish</h2>
@@ -69,4 +138,10 @@ header .download-link {
 <section id="support"><h2>Make the moment yours.</h2><p>Choose a composition or a pose, lock the frame, and hand your iPhone to the person taking your photo. Align with the guide, take the photo, then review and save your favorites.</p><p>Try every feature with 30 successful captures, with no time limit. Each successful photo in a burst counts separately. A single in-app purchase unlocks unlimited photography. No subscription. Already captured photos remain available to save.</p><h3>Restore your purchase</h3><p>Open Settings &amp; privacy, choose SnapWish Pro, then Restore purchases. Use the Apple Account that purchased the unlock. Available camera formats and lenses depend on your device and capture mode.</p><h3>Need help?</h3><p>Check the app's camera, Photos, and microphone permissions in Settings. If you cannot take a photo, close other camera apps and try again. Contact <a href="mailto:support@docmate.me?subject=SnapWish%20support">support@docmate.me</a> with your device model, iOS version and app version. Do not send personal photos or payment details unless you choose to share information necessary to resolve your request.</p></section>
 <section id="privacy"><h2>Privacy policy</h2><p>Effective December 14, 2026 · SnapWish 1.0</p><p>SnapWish is an on-device photography assistant by Chung Yin Lee. The app does not require a developer account or collect your camera images, selected reference images, audio, contacts, or location for transmission to the developer. It does not include advertising or tracking.</p><h3>Camera, photos, and microphone</h3><p>Camera frames, imported reference photos, outlines, and composition analysis are processed on your device. Session references are temporary. Photos are saved to your Photos library only when you choose to save them. The microphone is used for sound when you choose supported Live Photo capture. Apple manages system permissions and any Photos or iCloud syncing you have enabled.</p><h3>Settings and purchases</h3><p>Your language, preferences, and free capture allowance are stored locally, including device-local Keychain and app storage for the allowance. Apple StoreKit handles in-app purchases and purchase restoration. The developer does not receive your card details. Apple processes purchase information according to <a href="https://www.apple.com/legal/privacy/">Apple's privacy policy</a>.</p><h3>Support and your choices</h3><p>If you contact support, the information you voluntarily provide is used to respond to your request. Please avoid sharing unnecessary personal information. You can change permissions in iOS Settings and delete saved photos in Photos. For privacy questions or requests about information you have sent to support, contact <a href="mailto:support@docmate.me?subject=SnapWish%20privacy">support@docmate.me</a>. This website is hosted on GitHub Pages; its hosting provider may process ordinary web request information under its own privacy policy.</p></section>
 <section id="credits"><h2>Photo credits</h2><p>Illustrated tutorial photo: <a href="https://www.pexels.com/photo/tranquil-young-asian-woman-standing-near-old-stone-house-during-sightseeing-trip-3701244/">Nothing Ahead / Pexels</a> (<a href="https://www.pexels.com/license/">Pexels license</a>). Crops demonstrate composition, not product endorsement. Additional credited sample images in the app include NASA and US Senate public-domain images and a Mount Fuji panorama by Bob Tan (<a href="https://commons.wikimedia.org/wiki/File:Aerial_panorama_of_Mount_Fuji_from_Lake_Saiko._June_2023.jpg">CC BY 4.0 source</a>).</p></section>
-<footer>© 2026 Chung Yin Lee · SnapWish</footer></main></body></html>
+<footer>© 2026 Chung Yin Lee · SnapWish
+<nav class="section-nav" aria-label="Support links">
+  <a href="#support">Support</a>
+  <a href="#privacy">Privacy</a>
+  <a href="#credits">Photo credits</a>
+</nav>
+</footer></main></body></html>
