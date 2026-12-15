@@ -4,6 +4,16 @@ const shareStatus = sharePanel.querySelector('[role="status"]');
 const shareButton = sharePanel.querySelector('[data-native-share]');
 const copyButton = sharePanel.querySelector('[data-copy-share]');
 
+const pageShareUrl = new URL(shareLink.value);
+function updateShareLink() {
+  const section = location.hash;
+  pageShareUrl.hash = section && document.getElementById(section.slice(1)) ? section : '';
+  shareLink.value = pageShareUrl.href;
+}
+
+updateShareLink();
+window.addEventListener('hashchange', updateShareLink);
+
 const source = new URL(location.href).searchParams.get('source');
 const campaignAttribute = { share: 'data-share-campaign', youtube: 'data-youtube-campaign' };
 if (Object.hasOwn(campaignAttribute, source)) {
