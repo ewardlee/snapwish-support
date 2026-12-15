@@ -68,6 +68,16 @@
     <loc>https://ewardlee.github.io/snapwish-support/guides/fotos-cabalgata-reyes/</loc>
   </url>
   <url>
+    <loc>https://ewardlee.github.io/snapwish-support/guides/fotos-cabalgata-reyes/video/</loc>
+      <video:video>
+        <video:thumbnail_loc>https://ewardlee.github.io/snapwish-support/guides/fotos-cabalgata-reyes/snapwish-cabalgata-reyes-poster.jpg</video:thumbnail_loc>
+        <video:title>Foto de familia en la Cabalgata de Reyes en 15 segundos</video:title>
+        <video:description>Dejad sitio para quien suele hacer la foto y enseñad el encuadre antes de pasar el móvil. Vídeo sin audio, con texto en español.</video:description>
+        <video:content_loc>https://ewardlee.github.io/snapwish-support/guides/fotos-cabalgata-reyes/snapwish-cabalgata-reyes-15s-es.mp4</video:content_loc>
+        <video:duration>15</video:duration>
+      </video:video>
+  </url>
+  <url>
     <loc>https://ewardlee.github.io/snapwish-support/guides/foto-kota-tua-jakarta/</loc>
   </url>
   <url>
@@ -218,6 +228,16 @@
   </url>
   <url>
     <loc>https://ewardlee.github.io/snapwish-support/guides/outfit-photos/kr/</loc>
+  </url>
+  <url>
+    <loc>https://ewardlee.github.io/snapwish-support/guides/outfit-photos/kr/video/</loc>
+      <video:video>
+        <video:thumbnail_loc>https://ewardlee.github.io/snapwish-support/guides/outfit-photos/kr/snapwish-winter-outfit-poster.jpg</video:thumbnail_loc>
+        <video:title>겨울 코디 전신샷을 신발까지 담는 법, 15초 영상</video:title>
+        <video:description>친구에게 아이폰을 건네기 전에 머리 위와 부츠 아래 여백을 보여 주세요. 실제 포즈 선택 화면과 한국어 자막을 담은 무음 영상입니다.</video:description>
+        <video:content_loc>https://ewardlee.github.io/snapwish-support/guides/outfit-photos/kr/snapwish-winter-outfit-15s-ko.mp4</video:content_loc>
+        <video:duration>15</video:duration>
+      </video:video>
   </url>
   <url>
     <loc>https://ewardlee.github.io/snapwish-support/holiday/your-wish-photo/</loc>
