@@ -76,5 +76,14 @@
 </section>
 </main>
 <footer class="wrap"><a href="../../#privacy">Support and privacy</a></footer>
+<script>
+if (new URLSearchParams(location.search).get('source') === 'reddit') {
+  for (const link of document.querySelectorAll('main a[href^="https://apps.apple.com/"]')) {
+    const storeUrl = new URL(link.href);
+    storeUrl.searchParams.set('ct', 'sw_reddit_pose_demo');
+    link.href = storeUrl.href;
+  }
+}
+</script>
 </body>
 </html>
