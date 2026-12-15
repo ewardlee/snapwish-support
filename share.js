@@ -5,8 +5,7 @@ const shareButton = sharePanel.querySelector('[data-native-share]');
 const copyButton = sharePanel.querySelector('[data-copy-share]');
 
 if (new URL(location.href).searchParams.get('source') === 'share') {
-  const store = document.querySelector('[data-share-campaign]');
-  if (store) {
+  for (const store of document.querySelectorAll('a[data-share-campaign]')) {
     const storeUrl = new URL(store.href);
     storeUrl.searchParams.set('ct', store.dataset.shareCampaign);
     store.href = storeUrl.href;
