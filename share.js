@@ -15,7 +15,11 @@ updateShareLink();
 window.addEventListener('hashchange', updateShareLink);
 
 const source = new URL(location.href).searchParams.get('source');
-const campaignAttribute = { share: 'data-share-campaign', youtube: 'data-youtube-campaign' };
+const campaignAttribute = {
+  share: 'data-share-campaign',
+  youtube: 'data-youtube-campaign',
+  'get-indie-apps': 'data-get-indie-apps-campaign',
+};
 if (Object.hasOwn(campaignAttribute, source)) {
   const attribute = campaignAttribute[source];
   for (const store of document.querySelectorAll(`a[${attribute}]`)) {
