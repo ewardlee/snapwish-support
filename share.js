@@ -6,9 +6,11 @@ const copyButton = sharePanel.querySelector('[data-copy-share]');
 
 if (new URL(location.href).searchParams.get('source') === 'share') {
   const store = document.querySelector('[data-share-campaign]');
-  const storeUrl = new URL(store.href);
-  storeUrl.searchParams.set('ct', store.dataset.shareCampaign);
-  store.href = storeUrl.href;
+  if (store) {
+    const storeUrl = new URL(store.href);
+    storeUrl.searchParams.set('ct', store.dataset.shareCampaign);
+    store.href = storeUrl.href;
+  }
 
   for (const link of document.querySelectorAll('footer nav a[hreflang], a[data-keep-share]')) {
     const url = new URL(link.href);
