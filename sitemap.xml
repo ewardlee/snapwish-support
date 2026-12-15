@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
   <url>
     <loc>https://ewardlee.github.io/snapwish-support/</loc>
   </url>
@@ -44,6 +44,13 @@
   </url>
   <url>
     <loc>https://ewardlee.github.io/snapwish-support/guides/choose-a-pose/</loc>
+      <video:video>
+        <video:thumbnail_loc>https://ewardlee.github.io/snapwish-support/guides/choose-a-pose/choose-a-pose-poster.jpg</video:thumbnail_loc>
+        <video:title>Browse solo and two-person poses in SnapWish</video:title>
+        <video:description>A six-second silent screen recording of the SnapWish pose browser switching between One person and Two people.</video:description>
+        <video:content_loc>https://ewardlee.github.io/snapwish-support/guides/choose-a-pose/choose-a-pose-6s.mp4</video:content_loc>
+        <video:duration>6</video:duration>
+      </video:video>
   </url>
   <url>
     <loc>https://ewardlee.github.io/snapwish-support/guides/weihnachtsmarkt-fotos/</loc>
@@ -89,9 +96,25 @@
   </url>
   <url>
     <loc>https://ewardlee.github.io/snapwish-support/guides/photo-reveillon-paris/video/</loc>
+      <video:video>
+        <video:thumbnail_loc>https://ewardlee.github.io/snapwish-support/guides/photo-reveillon-paris/snapwish-paris-reveillon-15s-fr-poster.jpg</video:thumbnail_loc>
+        <video:title>Photo de groupe du Nouvel An à Paris en 15 secondes</video:title>
+        <video:description>Gardez un détail des Champs-Élysées dans le cadre, puis montrez le cadrage à la personne qui prend la photo. Vidéo sans son, avec du texte en français.</video:description>
+        <video:content_loc>https://ewardlee.github.io/snapwish-support/guides/photo-reveillon-paris/snapwish-paris-reveillon-15s-fr.mp4</video:content_loc>
+        <video:duration>15</video:duration>
+        <video:publication_date>2026-12-15T06:26:32Z</video:publication_date>
+      </video:video>
   </url>
   <url>
     <loc>https://ewardlee.github.io/snapwish-support/guides/photo-reveillon-paris/video-30s/</loc>
+      <video:video>
+        <video:thumbnail_loc>https://ewardlee.github.io/snapwish-support/guides/photo-reveillon-paris/snapwish-paris-reveillon-30s-fr-poster.jpg</video:thumbnail_loc>
+        <video:title>Photo de groupe du Nouvel An à Paris en 30 secondes</video:title>
+        <video:description>Choisissez un repère sur les Champs-Élysées, sélectionnez une pose et montrez votre cadrage à la personne qui prend la photo. Vidéo sans son, avec des étapes en français.</video:description>
+        <video:content_loc>https://ewardlee.github.io/snapwish-support/guides/photo-reveillon-paris/snapwish-paris-reveillon-30s-fr.mp4</video:content_loc>
+        <video:duration>30</video:duration>
+        <video:publication_date>2026-12-15T07:15:44Z</video:publication_date>
+      </video:video>
   </url>
   <url>
     <loc>https://ewardlee.github.io/snapwish-support/guides/taipei-new-year-photos/</loc>
@@ -101,12 +124,28 @@
   </url>
   <url>
     <loc>https://ewardlee.github.io/snapwish-support/guides/nguyen-hue-countdown-photos/video/</loc>
+      <video:video>
+        <video:thumbnail_loc>https://ewardlee.github.io/snapwish-support/guides/nguyen-hue-countdown-photos/snapwish-nguyen-hue-15s-vi-poster.jpg</video:thumbnail_loc>
+        <video:title>Video 15 giây: chụp ảnh nhóm trước countdown Nguyễn Huệ</video:title>
+        <video:description>Xem mẹo giữ đèn phố trong ảnh nhóm và đoạn quay màn hình chọn dáng của SnapWish đang phát hành.</video:description>
+        <video:content_loc>https://ewardlee.github.io/snapwish-support/guides/nguyen-hue-countdown-photos/snapwish-nguyen-hue-15s-vi.mp4</video:content_loc>
+        <video:duration>15</video:duration>
+        <video:publication_date>2026-12-15T06:08:21Z</video:publication_date>
+      </video:video>
   </url>
   <url>
     <loc>https://ewardlee.github.io/snapwish-support/guides/bosingak-new-year-photos/</loc>
   </url>
   <url>
     <loc>https://ewardlee.github.io/snapwish-support/guides/bosingak-new-year-photos/video/</loc>
+      <video:video>
+        <video:thumbnail_loc>https://ewardlee.github.io/snapwish-support/guides/bosingak-new-year-photos/snapwish-bosingak-15s-ko-poster.jpg</video:thumbnail_loc>
+        <video:title>보신각 타종 전 단체 사진 찍기</video:title>
+        <video:description>15초 동안 보신각 앞에서 친구들과 사진을 찍는 순서와 출시된 SnapWish의 포즈 선택 화면을 보여 드려요.</video:description>
+        <video:content_loc>https://ewardlee.github.io/snapwish-support/guides/bosingak-new-year-photos/snapwish-bosingak-15s-ko.mp4</video:content_loc>
+        <video:duration>15</video:duration>
+        <video:publication_date>2026-12-15T06:15:45Z</video:publication_date>
+      </video:video>
   </url>
   <url>
     <loc>https://ewardlee.github.io/snapwish-support/guides/odaiba-new-year-photos/</loc>
@@ -116,18 +155,42 @@
   </url>
   <url>
     <loc>https://ewardlee.github.io/snapwish-support/guides/iconsiam-countdown-photos/video/</loc>
+      <video:video>
+        <video:thumbnail_loc>https://ewardlee.github.io/snapwish-support/guides/iconsiam-countdown-photos/snapwish-iconsiam-15s-th-poster.jpg</video:thumbnail_loc>
+        <video:title>ถ่ายรูปกับเพื่อนก่อนเคานต์ดาวน์ไอคอนสยามใน 15 วินาที</video:title>
+        <video:description>เก็บหน้าเพื่อนกับแสงริมเจ้าพระยาไว้ในรูปเดียว แล้วให้เพื่อนดูเฟรมก่อนส่งมือถือ คลิป 15 วินาทีมีข้อความภาษาไทยและไม่มีเสียง</video:description>
+        <video:content_loc>https://ewardlee.github.io/snapwish-support/guides/iconsiam-countdown-photos/snapwish-iconsiam-15s-th.mp4</video:content_loc>
+        <video:duration>15</video:duration>
+        <video:publication_date>2026-12-15T05:55:09Z</video:publication_date>
+      </video:video>
   </url>
   <url>
     <loc>https://ewardlee.github.io/snapwish-support/guides/times-square-new-year-photos/</loc>
   </url>
   <url>
     <loc>https://ewardlee.github.io/snapwish-support/guides/times-square-new-year-photos/video/</loc>
+      <video:video>
+        <video:thumbnail_loc>https://ewardlee.github.io/snapwish-support/guides/times-square-new-year-photos/snapwish-times-square-new-year-poster.jpg</video:thumbnail_loc>
+        <video:title>Take the Times Square group photo before the Ball Drop</video:title>
+        <video:description>A 30-second SnapWish tutorial on taking a group portrait near Times Square before joining the New Year’s Eve line. It shows the released app’s pose picker alongside tips for storefront lighting and swapping photographers.</video:description>
+        <video:content_loc>https://ewardlee.github.io/snapwish-support/guides/times-square-new-year-photos/snapwish-times-square-new-year-30s-en.mp4</video:content_loc>
+        <video:duration>30</video:duration>
+        <video:publication_date>2026-12-15T04:00:10Z</video:publication_date>
+      </video:video>
   </url>
   <url>
     <loc>https://ewardlee.github.io/snapwish-support/guides/london-new-year-photos/</loc>
   </url>
   <url>
     <loc>https://ewardlee.github.io/snapwish-support/guides/london-new-year-photos/video/</loc>
+      <video:video>
+        <video:thumbnail_loc>https://ewardlee.github.io/snapwish-support/guides/london-new-year-photos/snapwish-london-new-year-15s-en-gb-poster.jpg</video:thumbnail_loc>
+        <video:title>London New Year’s Eve group photo in 15 seconds</video:title>
+        <video:description>See how to keep a London landmark in a group photo and show the framing to the next photographer. Silent video with English text.</video:description>
+        <video:content_loc>https://ewardlee.github.io/snapwish-support/guides/london-new-year-photos/snapwish-london-new-year-15s-en-gb.mp4</video:content_loc>
+        <video:duration>15</video:duration>
+        <video:publication_date>2026-12-15T06:26:32Z</video:publication_date>
+      </video:video>
   </url>
   <url>
     <loc>https://ewardlee.github.io/snapwish-support/guides/couple-photos/us/</loc>
@@ -167,6 +230,14 @@
   </url>
   <url>
     <loc>https://ewardlee.github.io/snapwish-support/holiday/jp/marunouchi/</loc>
+      <video:video>
+        <video:thumbnail_loc>https://ewardlee.github.io/snapwish-support/holiday/jp/marunouchi/marunouchi-video-poster.jpg</video:thumbnail_loc>
+        <video:title>丸の内イルミネーションで、二人と光の並木を一枚に</video:title>
+        <video:description>丸の内仲通りで、二人の顔と光の並木を一緒に残すコツ。撮りたい構図を見せてからiPhoneを渡す流れを15秒で紹介します。音声はありません。</video:description>
+        <video:content_loc>https://ewardlee.github.io/snapwish-support/guides/choose-a-pose/snapwish-marunouchi-15s-ja.mp4</video:content_loc>
+        <video:duration>15</video:duration>
+        <video:publication_date>2026-12-15T02:58:26Z</video:publication_date>
+      </video:video>
   </url>
   <url>
     <loc>https://ewardlee.github.io/snapwish-support/holiday/jp/marunouchi/en/</loc>
