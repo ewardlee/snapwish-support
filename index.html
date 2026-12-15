@@ -22,7 +22,7 @@ header .download-link {
   border-radius: .45rem;
   font-weight: 700;
 }
-.store-regions {
+.store-regions, .guide-markets {
   list-style: none;
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(min(100%, 9rem), 1fr));
@@ -42,6 +42,19 @@ header .download-link {
 #download :focus-visible, header a:focus-visible {
   outline: 2px solid currentColor;
   outline-offset: 3px;
+}
+.guide-markets {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 12rem), 1fr));
+  gap: 1rem;
+}
+.guide-markets h3 {
+  margin: 0 0 .25rem;
+  font-size: 1rem;
+}
+.guide-markets a {
+  display: block;
+  width: fit-content;
+  padding-block: .25rem;
 }
 
 .hero {
@@ -95,21 +108,8 @@ header nav a { margin: 0; }
     </a>
   </div>
   <nav aria-label="Photo guides">
+    <a href="#photo-guides">Photo guides by language</a>
     <a href="holiday/">Holiday photo challenges</a>
-    <a href="guides/travel-photos/us/">Travel photo tips</a>
-    <a href="guides/couple-photos/us/">Couple photo tips</a>
-    <a href="guides/weihnachtsmarkt-fotos/" lang="de-DE">Weihnachtsmarkt-Fotos</a>
-    <a href="guides/fotos-na-praia/" lang="pt-BR">Fotos na praia</a>
-    <a href="guides/foto-ceia-natal/" lang="pt-BR">Foto de família na ceia de Natal</a>
-    <a href="guides/photo-famille-fetes/" lang="fr-FR">Photo de famille à Noël</a>
-    <a href="guides/foto-capodanno/" lang="it-IT">Foto di gruppo a Capodanno</a>
-    <a href="guides/fotos-cabalgata-reyes/" lang="es-ES">Fotos en la Cabalgata de Reyes</a>
-    <a href="guides/foto-kota-tua-jakarta/" lang="id-ID">Tips foto di Kota Tua Jakarta</a>
-    <a href="guides/lodhi-garden-photo/" lang="hi-IN">लोधी गार्डन में फ़ोटो</a>
-    <a href="guides/galata-fotograf/" lang="tr-TR">Galata’da fotoğraf çekme</a>
-    <a href="guides/shanghai-bund-photos/" lang="zh-CN">上海外滩拍照攻略</a>
-    <a href="guides/sydney-christmas-photos/" lang="en-AU">Sydney Christmas photo guide</a>
-    <a href="guides/orchard-road-christmas-photos/" lang="en-SG">Orchard Road Christmas photo tips</a>
   </nav>
 </div></header><main>
 
@@ -144,7 +144,72 @@ header nav a { margin: 0; }
     <li><a lang="zh-CN" dir="auto" href="https://apps.apple.com/cn/app/id6846867624?pt=129113461&amp;ct=sw_home_store_cn&amp;mt=8">中国大陆</a></li>
 </ul>
 </details>
-<p><a href="https://apps.apple.com/app/id6846867624">Open SnapWish in the App Store</a></p>
+<p><a href="https://apps.apple.com/app/id6846867624?pt=129113461&amp;ct=sw_home_store_global&amp;mt=8">Open SnapWish in the App Store</a></p>
+</section>
+<section id="photo-guides" aria-labelledby="photo-guides-title">
+<h2 id="photo-guides-title">Photo guides by language</h2>
+<ul class="guide-markets">
+  <li lang="en"><h3>English</h3>
+    <a href="guides/couple-photos/us/">Show your partner the photo you want</a>
+    <a href="guides/travel-photos/us/">Travel photo tips</a>
+    <a href="guides/london-new-year-photos/">London New Year photos</a>
+    <a href="guides/sydney-christmas-photos/">Sydney Christmas photos</a>
+    <a href="guides/orchard-road-christmas-photos/">Orchard Road Christmas photos</a>
+  </li>
+  <li lang="ja-JP"><h3>日本語</h3>
+    <a href="guides/couple-photos/jp/">イルミネーションで撮ってほしい構図を伝える</a>
+    <a href="guides/odaiba-new-year-photos/">お台場で年越しする前に集合写真を撮る</a>
+  </li>
+  <li lang="ko-KR"><h3>한국어</h3>
+    <a href="guides/couple-photos/kr/">연말 데이트 사진 두 컷으로 구도 맞추기</a>
+    <a href="guides/bosingak-new-year-photos/">보신각 타종 전에 단체 사진 찍기</a>
+  </li>
+  <li lang="zh-TW"><h3>繁體中文（台灣）</h3>
+    <a href="guides/couple-photos/tw/">請另一半拍照時，先給對方看構圖</a>
+    <a href="guides/taipei-new-year-photos/">台北 101 跨年合照</a>
+  </li>
+  <li lang="zh-HK"><h3>廣東話（香港）</h3>
+    <a href="guides/victoria-harbour-new-year-photos/#victoria-harbour-short">維港跨年合照短片</a>
+    <a href="guides/travel-photos/hk/">旅行點樣請朋友幫手影相</a>
+  </li>
+  <li lang="vi"><h3>Tiếng Việt</h3>
+    <a href="guides/nguyen-hue-countdown-photos/">Chụp ảnh nhóm ở phố đi bộ Nguyễn Huệ</a>
+    <a href="guides/travel-photos/vn/">Mẹo nhờ người khác chụp ảnh khi đi du lịch</a>
+  </li>
+  <li lang="th"><h3>ภาษาไทย</h3>
+    <a href="guides/iconsiam-countdown-photos/">ถ่ายรูปหมู่ก่อนเคานต์ดาวน์ที่ไอคอนสยาม</a>
+    <a href="guides/travel-photos/th/">เคล็ดลับฝากคนอื่นถ่ายรูปตอนเที่ยว</a>
+  </li>
+  <li lang="de-DE"><h3>Deutsch</h3>
+    <a href="guides/weihnachtsmarkt-fotos/">Weihnachtsmarkt-Fotos</a>
+  </li>
+  <li lang="fr-FR"><h3>Français</h3>
+    <a href="guides/photo-famille-fetes/">Photo de famille à Noël</a>
+    <a href="guides/photo-reveillon-paris/">Photo de groupe au réveillon à Paris</a>
+  </li>
+  <li lang="es-ES"><h3>Español</h3>
+    <a href="guides/fotos-cabalgata-reyes/">Fotos en la Cabalgata de Reyes</a>
+  </li>
+  <li lang="it-IT"><h3>Italiano</h3>
+    <a href="guides/foto-capodanno/">Foto di gruppo a Capodanno</a>
+  </li>
+  <li lang="pt-BR"><h3>Português (Brasil)</h3>
+    <a href="guides/fotos-na-praia/">Fotos na praia</a>
+    <a href="guides/foto-ceia-natal/">Foto de família na ceia de Natal</a>
+  </li>
+  <li lang="id-ID"><h3>Bahasa Indonesia</h3>
+    <a href="guides/foto-kota-tua-jakarta/">Tips foto di Kota Tua Jakarta</a>
+  </li>
+  <li lang="hi-IN"><h3>हिन्दी</h3>
+    <a href="guides/lodhi-garden-photo/">लोधी गार्डन में फ़ोटो</a>
+  </li>
+  <li lang="tr-TR"><h3>Türkçe</h3>
+    <a href="guides/galata-fotograf/">Galata’da fotoğraf çekme</a>
+  </li>
+  <li lang="zh-CN"><h3>简体中文</h3>
+    <a href="guides/shanghai-bund-photos/">上海外滩拍照攻略</a>
+  </li>
+</ul>
 </section>
 <section id="support"><h2>Make the moment yours.</h2><p>Choose a composition or a pose, lock the frame, and hand your iPhone to the person taking your photo. Align with the guide, take the photo, then review and save your favorites.</p><p>Try every feature with 30 successful captures, with no time limit. Each successful photo in a burst counts separately. A single in-app purchase unlocks unlimited photography. No subscription. Already captured photos remain available to save.</p><h3>Restore your purchase</h3><p>Open Settings &amp; privacy, choose SnapWish Pro, then Restore purchases. Use the Apple Account that purchased the unlock. Available camera formats and lenses depend on your device and capture mode.</p><h3>Need help?</h3><p>Check the app's camera, Photos, and microphone permissions in Settings. If you cannot take a photo, close other camera apps and try again. Contact <a href="mailto:support@docmate.me?subject=SnapWish%20support">support@docmate.me</a> with your device model, iOS version and app version. Do not send personal photos or payment details unless you choose to share information necessary to resolve your request.</p></section>
 <section id="privacy"><h2>Privacy policy</h2><p>Effective December 14, 2026 · SnapWish 1.0</p><p>SnapWish is an on-device photography assistant by Chung Yin Lee. The app does not require a developer account or collect your camera images, selected reference images, audio, contacts, or location for transmission to the developer. It does not include advertising or tracking.</p><h3>Camera, photos, and microphone</h3><p>Camera frames, imported reference photos, outlines, and composition analysis are processed on your device. Session references are temporary. Photos are saved to your Photos library only when you choose to save them. The microphone is used for sound when you choose supported Live Photo capture. Apple manages system permissions and any Photos or iCloud syncing you have enabled.</p><h3>Settings and purchases</h3><p>Your language, preferences, and free capture allowance are stored locally, including device-local Keychain and app storage for the allowance. Apple StoreKit handles in-app purchases and purchase restoration. The developer does not receive your card details. Apple processes purchase information according to <a href="https://www.apple.com/legal/privacy/">Apple's privacy policy</a>.</p><h3>Support and your choices</h3><p>If you contact support, the information you voluntarily provide is used to respond to your request. Please avoid sharing unnecessary personal information. You can change permissions in iOS Settings and delete saved photos in Photos. For privacy questions or requests about information you have sent to support, contact <a href="mailto:support@docmate.me?subject=SnapWish%20privacy">support@docmate.me</a>. This website is hosted on GitHub Pages; its hosting provider may process ordinary web request information under its own privacy policy.</p></section>
