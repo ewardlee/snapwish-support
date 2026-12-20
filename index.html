@@ -76,7 +76,8 @@ header .download-link {
 .hero-demo img {
   display: block;
   width: auto;
-  height: clamp(140px, 26vw, 230px);
+  height: auto;
+  width: min(100%, 350px);
   max-width: 100%;
   border-radius: .65rem;
   object-fit: contain;
@@ -103,7 +104,12 @@ header nav a { margin: 0; }
 }
 .section-nav { margin-top: 1rem; }
 .section-nav a { color: inherit; margin-right: 1.25rem; }
-@media (max-width: 370px) {
+header { padding-top: clamp(2rem, 6vw, 4rem); }
+.hero { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+.hero-resources { margin-top: 1.3rem; }
+.hero-resources summary { cursor: pointer; color: #ffe0ab; padding-block: .4rem; }
+.hero-resources nav { margin-top: .4rem; }
+@media (max-width: 620px) {
   .hero { grid-template-columns: minmax(0, 1fr); }
   .hero-demo { justify-self: start; }
 }
@@ -117,10 +123,11 @@ header nav a { margin: 0; }
       <p class="allowance">30 successful captures free. One-time Pro unlock.</p>
     </div>
     <a class="hero-demo" href="guides/choose-a-pose/">
-      <img src="guides/choose-a-pose/choose-a-pose-poster.jpg" width="720" height="1560" alt="">
+      <img src="press/snapwish-2-0/pose-home.webp" width="1050" height="700" alt="SnapWish shows a gold pose outline around the person in a prepared reference photo." fetchpriority="high" decoding="async">
       <span>Watch the 6-second demo</span>
     </a>
   </div>
+  <details class="hero-resources"><summary>Photo guides and holidays</summary>
   <nav aria-label="Photo guides">
     <a href="#photo-guides">Photo guides by language</a>
     <a href="holiday/">Holiday photo challenges</a>
@@ -132,6 +139,7 @@ header nav a { margin: 0; }
     <a href="#guides-vi" lang="vi">Tiếng Việt</a>
     <a href="#guides-th" lang="th">ภาษาไทย</a>
   </nav>
+  </details>
 </div></header><main>
 
 <section id="download" aria-labelledby="download-title">
